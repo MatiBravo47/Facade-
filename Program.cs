@@ -66,8 +66,7 @@ namespace Facade
     {
         static void Main(string[] args)
         {
-            //El cliente solo conoce la fachada
-            
+            //El cliente solo conoce la fachada           
             CompraFacade compra = new CompraFacade();
             compra.RealizarCompra();
         }
